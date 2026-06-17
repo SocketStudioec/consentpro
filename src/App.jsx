@@ -2,6 +2,7 @@ import Header from './components/Header'
 import Hero from './components/Hero'
 import TrustBar from './components/TrustBar'
 import Riesgo from './components/Riesgo'
+import Casos from './components/Casos'
 import Verificacion from './components/Verificacion'
 import Modulos from './components/Modulos'
 import Plataforma from './components/Plataforma'
@@ -35,6 +36,7 @@ export default function App() {
         <Hero />
         <TrustBar />
         <Riesgo />
+        <Casos />
         <Verificacion />
         <Modulos />
         <Plataforma />

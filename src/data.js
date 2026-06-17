@@ -62,6 +62,61 @@ export const RISK = {
   ],
 }
 
+// Casos reales registrados por la SPDP (neuroventa: prueba social + autoridad + urgencia)
+// Fuente: Superintendencia de Protección de Datos Personales (SPDP), resoluciones del 1 dic 2025.
+export const SPDP = {
+  eyebrow: 'Esto ya está pasando en Ecuador',
+  title: 'La SPDP ya sanciona el consentimiento que no se puede demostrar',
+  body: 'El 1 de diciembre de 2025, la Superintendencia de Protección de Datos Personales emitió sus primeras sanciones por infracciones graves a la LOPDP. Las dos tienen la misma raíz: consentimiento mal gestionado. Y 2026 es el año en que inician los operativos de control efectivos.',
+  quote: 'El tratamiento de datos exige rigor, transparencia y responsabilidad proactiva.',
+  quoteAuthor: 'Superintendencia de Protección de Datos Personales',
+  cases: [
+    {
+      org: 'LIGAPRO',
+      sub: 'Liga Profesional de Fútbol · app “Fan ID”',
+      fine: 'US$ 259.644',
+      detail: 'Tuvo que notificar a 14.398 titulares que su consentimiento era inválido y eliminar sus datos personales.',
+    },
+    {
+      org: 'FEF',
+      sub: 'Federación Ecuatoriana de Fútbol · app “Fan FEF”',
+      fine: 'US$ 194.856',
+      detail: 'Obligada a actualizar su RAT, implementar su política de datos, notificar el consentimiento inválido y eliminar los datos.',
+    },
+  ],
+  highlight: { figure: '≈ US$ 450.000', label: 'en multas combinadas, por no poder demostrar un consentimiento válido' },
+  tiein: 'ConsentPro previene exactamente esto: identidad verificada, finalidad explícita y un certificado con QR desde el primer “acepto”. La evidencia que a estas organizaciones les faltó.',
+
+  // Información útil: lo que la SPDP ya exige (neuroventa: crea la necesidad)
+  obligacionesTitle: 'Lo que la SPDP ya te exige',
+  obligacionesIntro: 'No es opcional ni a futuro: estas obligaciones ya están vigentes para toda empresa que trate datos en Ecuador. ConsentPro te ayuda a cumplir varias de ellas, no solo el consentimiento.',
+  obligaciones: [
+    { t: 'Registrar tu Delegado de Protección de Datos', d: 'El DPDP del sector privado debía registrarse ante la SPDP (Resolución SPDP-2025-0028-R).', cp: true },
+    { t: 'Mantener el RAT actualizado', d: 'Un Registro de Actividades de Tratamiento con finalidades, base legal, categorías y plazos de conservación.', cp: true },
+    { t: 'Obtener consentimiento válido', d: 'Libre, específico, informado e inequívoco. Sin casillas premarcadas, opt-out por omisión ni engaño.', cp: true },
+    { t: 'Entregar el aviso de privacidad', d: 'Informar al titular la finalidad, la base legal y los destinatarios al momento de recolectar sus datos.', cp: true },
+    { t: 'Notificar brechas en 5 días hábiles', d: 'Toda vulneración de seguridad debe reportarse a la SPDP dentro de 5 días, y al titular si hay alto riesgo.', cp: false },
+    { t: 'Atender los derechos del titular', d: 'Acceso, rectificación, eliminación, oposición, portabilidad y revocación, dentro de los plazos de ley.', cp: true },
+  ],
+
+  // Multas exactas (sector privado)
+  multas: [
+    { nivel: 'Infracción leve', rango: '0,1 % – 0,7 %', base: 'de los ingresos anuales del responsable' },
+    { nivel: 'Infracción grave', rango: '0,7 % – 1,0 %', base: 'de los ingresos anuales, más cese y supresión de datos' },
+  ],
+
+  // Línea de tiempo (neuroventa: urgencia)
+  fechasTitle: 'La fiscalización ya empezó',
+  fechas: [
+    { fecha: '26 may 2023', hito: 'Entra en vigor el régimen sancionatorio de la LOPDP' },
+    { fecha: 'Nov–Dic 2025', hito: 'Ventana de registro obligatorio del Delegado (sector privado)' },
+    { fecha: '1 Dic 2025', hito: 'Primeras sanciones graves: LIGAPRO y FEF' },
+    { fecha: '2026', hito: 'Inician los operativos de control efectivos en todo el país' },
+  ],
+
+  source: 'Fuentes: SPDP — primeras sanciones por infracción grave (Art. 68 LOPDP, 1 dic 2025); Resoluciones SPDP-2025-0022-R (cálculo de multas) y SPDP-2025-0028-R (registro de Delegados); régimen sancionatorio LOPDP, Arts. 68 y 71. spdp.gob.ec',
+}
+
 // Métodos de verificación de identidad — diferenciador clave
 export const VERIFICACION = {
   eyebrow: 'Verificación de identidad',
